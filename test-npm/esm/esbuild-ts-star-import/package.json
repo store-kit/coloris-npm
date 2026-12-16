@@ -1,11 +1,11 @@
 {
   "name": "parcel-ts-star-import",
-  "packageManager": "yarn@3.5.0",
+  "packageManager": "yarn@4.19.0",
   "version": "1.0.0",
   "source": "src/index.ts",
   "devDependencies": {
-    "canvas": "^2.11.0",
-    "esbuild": "^0.17.13"
+    "canvas": "^3.2.5",
+    "esbuild": "^0.28.2"
   },
   "dependencies": {
     "@melloware/coloris-npm": "portal:../../.."

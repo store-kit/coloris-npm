@@ -1,8 +1,8 @@
 {
   "name": "browser-global",
-  "packageManager": "yarn@3.5.0",
+  "packageManager": "yarn@4.19.0",
   "version": "1.0.0",
   "devDependencies": {
-    "canvas": "^2.11.0"
+    "canvas": "^3.2.5"
   }
 }
