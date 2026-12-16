@@ -1,5 +1,6 @@
 {
   "compilerOptions": {
+    "types": [],
     "allowSyntheticDefaultImports": false,
     "noImplicitAny": true,
     "moduleResolution": "node",
