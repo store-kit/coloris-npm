@@ -12,12 +12,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@lezer/lr@npm:^1.0.0":
-  version: 1.4.14
-  resolution: "@lezer/lr@npm:1.4.14"
+"@lezer/lr@npm:1.4.13":
+  version: 1.4.13
+  resolution: "@lezer/lr@npm:1.4.13"
   dependencies:
     "@lezer/common": "npm:^1.0.0"
-  checksum: 10/33ea3aacbf9fe6216327f86ca03a2d6021ac78299d05b4edc8227a67f5ff83def68a5de2f57247fa6b40c6f7fa46dd86a5eb902270d400d86f0f24ab40cfbef0
+  checksum: 10/1c8658d6dd7cd4bd9c2d39c4e853c96dc3a1d631a052e30a396596a8f21c111cc1a3597685d42c1f8b1e282fc143d3a7b42dde3357e486c64ed30c4ccfbd5e0a
   languageName: node
   linkType: hard
 
